@@ -42,16 +42,6 @@ I am also an AI Agent Developer, building TicketBot for on-call engineering: an 
       <p>Building TicketBot for on-call engineering: retrieval-grounded triage, evidence-aware RCA generation, investigation memory, and human-in-the-loop follow-up.</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/King-Dylan/tidb-perf-support-bundle-lean">tidb-perf-support-bundle-lean</a></h3>
-      <p>A TiDB performance support workspace for reproducible benchmark and diagnostic loops.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/King-Dylan/ticdc">TiCDC</a> / <a href="https://github.com/King-Dylan/tikv">TiKV</a></h3>
-      <p>TiDB ecosystem work around distributed execution paths, storage behavior, CDC, and cross-component debugging.</p>
-    </td>
-  </tr>
 </table>
 
 ## Toolbox
