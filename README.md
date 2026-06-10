@@ -53,21 +53,6 @@ I am also an AI Agent Developer, building TicketBot for on-call engineering: an 
   />
 </p>
 
-## GitHub Snapshot
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=King-Dylan&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true"
-    alt="King-Dylan GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=King-Dylan&layout=compact&theme=github_dark&hide_border=true&hide=html,css"
-    alt="King-Dylan top languages"
-  />
-</p>
-
 ## Working Notes
 
 - I care about source-backed answers more than polished guesses.
