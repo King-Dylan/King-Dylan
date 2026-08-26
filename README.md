@@ -1,9 +1,8 @@
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0F14,48:1F6FEB,100:2EA043&text=Jinlong%20Liu&fontColor=F0F6FC&fontSize=54&fontAlign=50&fontAlignY=36&desc=Database%20%26%20Infrastructure%20Engineer%20%C2%B7%20TiDB%20Optimizer%20%C2%B7%20AI%20Agent%20Developer&descAlign=50&descAlignY=58&animation=fadeIn"
-  alt="Jinlong Liu - database and infrastructure engineer, TiDB optimizer contributor, and AI agent developer"
-/>
+<h1>Jinlong Liu</h1>
+
+<p><strong>Database &amp; Infrastructure Engineer · TiDB Optimizer · AI Agent Developer</strong></p>
 
 [![Profile](https://img.shields.io/badge/GitHub-King--Dylan-0B0F14?style=flat-square&logo=github&logoColor=white)](https://github.com/King-Dylan)
 [![PingCAP](https://img.shields.io/badge/PingCAP-TiDB%20Optimizer-1F6FEB?style=flat-square)](https://www.pingcap.com/)
@@ -57,19 +56,6 @@ Alongside my engineering work, I am pursuing an M.S. in Computer Science through
     alt="Go, Rust, Python, JavaScript, TypeScript, React, Node.js, Docker, Kubernetes, Prometheus, Grafana, PostgreSQL, Linux, Git, and GitHub Actions"
   />
 </p>
-
-## Graduate Study
-
-**Georgia Institute of Technology — M.S. in Computer Science (OMSCS)**
-
-Specialization: Computing Systems
-
-Current coursework (Fall 2026):
-
-- CS 6200 — Graduate Introduction to Operating Systems
-- CS 6250 — Computer Networks
-
-Current learning focus: operating systems, systems programming, computer networks, distributed systems, and AI infrastructure.
 
 ## Working Notes
 
